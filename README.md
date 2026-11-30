@@ -52,7 +52,6 @@ A Grafana dashboard tracks latency, throughput, and GPU utilization over time. M
 
 <img src="./leyendo-el-diario-periodico.gif" alt="freetime" width="200" align="left">&nbsp;&nbsp;&nbsp;
 
-Football has been my thing since college — I played right wing forward through my bachelor's and still get out on the pitch when I can. The rest of my free time goes to games (shooters and soulslikes — Counter-Strike, Sekiro) and books, usually Indian history.
 
 <br clear="left">
 
